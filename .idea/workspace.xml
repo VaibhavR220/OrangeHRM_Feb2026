@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7b0729e2-281b-49d3-aab7-5681820b2669" name="Changes" comment="" />
+    <list default="true" id="7b0729e2-281b-49d3-aab7-5681820b2669" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,6 +15,9 @@
         <option value="Python Script" />
       </list>
     </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
@@ -28,7 +33,9 @@
     "Python.main.executor": "Debug",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "dev.sweep.assistant.data.RecentlyUsedFiles": "testCases\\test_OrangeHRM_Login_DDT_002.py;Test_Data\\OrangeHRM_Test_Data.xlsx;Utilities\\XLUtils.py;testCases\\test_OrangeHRM_Login_001.py;Allure_Reports\\2f7b3c91-9ab6-4bec-b61c-ee6c5c0a8aa6-container.json;testCases\\conftest.py;pytest.ini;Run.bat;PageObjects\\Login_Page.py;main.py",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "dev.sweep.assistant.data.RecentlyUsedFiles": "Run.bat;testCases\\test_OrangeHRM_Login_DDT_002.py;Test_Data\\OrangeHRM_Test_Data.xlsx;Utilities\\XLUtils.py;testCases\\test_OrangeHRM_Login_001.py;Allure_Reports\\2f7b3c91-9ab6-4bec-b61c-ee6c5c0a8aa6-container.json;testCases\\conftest.py;pytest.ini;PageObjects\\Login_Page.py;main.py",
+    "git-widget-placeholder": "master",
     "settings.editor.selected.configurable": "preferences.pluginManager",
     "settings.editor.splitter.proportion": "0.27586207",
     "sweep.chatMode": "Agent"
